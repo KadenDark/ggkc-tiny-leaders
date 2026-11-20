@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tiny Leaders League Standings · Gamers Getaway KC</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#111318;--card:#1A1D25;--alt:#161920;--line:#2A2E3A;--text:#F3F1EC;--muted:#9EA3B0;--soft:#C9CCD5;--gold:#E9B949}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif}
+main{max-width:1040px;margin:0 auto;padding:48px 20px 64px;display:flex;flex-direction:column;gap:40px}
+.disp{font-family:'Barlow Condensed',Inter,sans-serif;font-weight:700;text-transform:uppercase}
+.eyebrow{margin:0;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+h1{margin:0;font-size:64px;line-height:.95;letter-spacing:.01em}
+h2{margin:0;font-size:28px;letter-spacing:.04em}
+header{display:flex;flex-direction:column;gap:12px}
+.muted{color:var(--muted);margin:0;font-size:14px}
+.sub{font-size:16px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;display:flex;flex-direction:column;gap:4px}
+.stat b{font-family:'Barlow Condensed',Inter,sans-serif;font-size:36px;line-height:1}
+.stat span{font-size:13px;color:var(--muted)}
+section{display:flex;flex-direction:column;gap:16px}
+.podium{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.card.lead{border:2px solid var(--gold)}
+.cardtop{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.prank{font-family:'Barlow Condensed',Inter,sans-serif;font-size:44px;font-weight:700;line-height:1;color:var(--muted)}
+.lead .prank{color:var(--gold)}
+.plabel{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.card h3{margin:0;font-size:22px}
+.ppts{display:flex;align-items:baseline;gap:8px}
+.big{font-family:'Barlow Condensed',Inter,sans-serif;font-size:52px;font-weight:700;line-height:1}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px}
+table{width:100%;min-width:760px;border-collapse:collapse;font-size:15px}
+thead tr{background:#20242E;color:var(--soft);font-size:12px;text-transform:uppercase;letter-spacing:.08em}
+thead th{padding:12px 10px;font-weight:600;text-align:center}
+thead th:nth-child(2){text-align:left}
+thead th:nth-child(3){color:var(--gold)}
+tbody tr:nth-child(odd){background:var(--card)}
+tbody tr:nth-child(even){background:var(--alt)}
+tbody td,tbody th{padding:12px 10px;border-top:1px solid var(--line)}
+tbody th{text-align:left;font-weight:600;white-space:nowrap}
+.num{text-align:center;font-variant-numeric:tabular-nums}
+.pts{font-weight:700;font-size:17px}
+.soft{color:var(--soft)}
+.gold{color:var(--gold);font-weight:700}
+.off{color:#6B7080}
+.badge{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:999px;font-weight:700;font-size:14px;color:var(--muted)}
+.badge.r1{background:var(--gold);color:#111318}
+.badge.r2,.badge.r3{background:#2E3240;color:var(--text)}
+.rules{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;gap:12px}
+.rules h2{font-size:24px}
+.rules ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px;font-size:15px;line-height:1.5;color:#D6D8DF}
+footer{font-size:13px;color:var(--muted)}
+@media (max-width:600px){h1{font-size:46px}.stat b{font-size:30px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<p class="eyebrow">Gamers Getaway KC · Thursday Nights</p>
+<h1 class="disp">Tiny Leaders League</h1>
+<p class="muted sub">Standings through Week 5 · Updated November 19, 2026</p>
+</header>
+<section aria-label="League at a glance"><div class="stats">
+<div class="stat"><b>20</b><span>Players so far</span></div>
+<div class="stat"><b>5</b><span>Weeks played</span></div>
+<div class="stat"><b>$5</b><span>Entry each night</span></div>
+</div></section>
+<section aria-labelledby="podium-h">
+<h2 id="podium-h" class="disp">Chasing the belt</h2>
+<div class="podium"><article class="card lead"><div class="cardtop"><span class="prank">#1</span><span class="plabel">Champion&#x27;s pace</span></div><h3>Josiah Burger</h3><div class="ppts"><span class="big">34</span><span class="muted">points</span></div><p class="muted">5 nights · 6.80 per night · 52.0% OMW</p></article><article class="card"><div class="cardtop"><span class="prank">#2</span><span class="plabel">Runner up</span></div><h3>Jasper Griffith</h3><div class="ppts"><span class="big">34</span><span class="muted">points</span></div><p class="muted">5 nights · 6.80 per night · 47.4% OMW</p></article><article class="card"><div class="cardtop"><span class="prank">#3</span><span class="plabel">Third</span></div><h3>Matthew Borchers</h3><div class="ppts"><span class="big">29</span><span class="muted">points</span></div><p class="muted">5 nights · 5.80 per night · 54.5% OMW</p></article></div>
+<p class="muted">Josiah and Jasper are tied on 34 points. Josiah holds the top spot on the opponent match win tiebreaker.</p>
+</section>
+<section aria-labelledby="table-h">
+<h2 id="table-h" class="disp">Full standings</h2>
+<div class="tablewrap"><table>
+<thead><tr><th scope="col">Rank</th><th scope="col">Player</th><th scope="col">Pts</th><th scope="col">Nights</th><th scope="col">Per night</th><th scope="col">10/22</th><th scope="col">10/29</th><th scope="col">11/5</th><th scope="col">11/12</th><th scope="col">11/19</th><th scope="col">OMW%</th></tr></thead>
+<tbody><tr><td class="num"><span class="badge r1">1</span></td><th scope="row">Josiah Burger</th><td class="num pts">34</td><td class="num soft">5</td><td class="num soft">6.80</td><td class="num ">4</td><td class="num ">6</td><td class="num gold">9</td><td class="num gold">9</td><td class="num ">6</td><td class="num soft">52.0%</td></tr><tr><td class="num"><span class="badge r2">2</span></td><th scope="row">Jasper Griffith</th><td class="num pts">34</td><td class="num soft">5</td><td class="num soft">6.80</td><td class="num ">6</td><td class="num ">6</td><td class="num ">6</td><td class="num ">7</td><td class="num gold">9</td><td class="num soft">47.4%</td></tr><tr><td class="num"><span class="badge r3">3</span></td><th scope="row">Matthew Borchers</th><td class="num pts">29</td><td class="num soft">5</td><td class="num soft">5.80</td><td class="num ">4</td><td class="num gold">9</td><td class="num ">6</td><td class="num ">6</td><td class="num ">4</td><td class="num soft">54.5%</td></tr><tr><td class="num"><span class="badge r0">4</span></td><th scope="row">Adam Ellis</th><td class="num pts">27</td><td class="num soft">5</td><td class="num soft">5.40</td><td class="num ">3</td><td class="num gold">9</td><td class="num ">6</td><td class="num ">3</td><td class="num ">6</td><td class="num soft">62.7%</td></tr><tr><td class="num"><span class="badge r0">5</span></td><th scope="row">Zach Dean</th><td class="num pts">20</td><td class="num soft">3</td><td class="num soft">6.67</td><td class="num off">·</td><td class="num off">·</td><td class="num gold">9</td><td class="num ">7</td><td class="num ">4</td><td class="num soft">61.8%</td></tr><tr><td class="num"><span class="badge r0">6</span></td><th scope="row">Joseph Gideon</th><td class="num pts">18</td><td class="num soft">4</td><td class="num soft">4.50</td><td class="num ">6</td><td class="num ">3</td><td class="num ">6</td><td class="num off">·</td><td class="num ">3</td><td class="num soft">57.9%</td></tr><tr><td class="num"><span class="badge r0">7</span></td><th scope="row">Dustin Wolfe</th><td class="num pts">15</td><td class="num soft">4</td><td class="num soft">3.75</td><td class="num ">3</td><td class="num off">·</td><td class="num ">3</td><td class="num ">3</td><td class="num ">6</td><td class="num soft">50.5%</td></tr><tr><td class="num"><span class="badge r0">8</span></td><th scope="row">Caden Hunt</th><td class="num pts">15</td><td class="num soft">2</td><td class="num soft">7.50</td><td class="num off">·</td><td class="num gold">9</td><td class="num ">6</td><td class="num off">·</td><td class="num off">·</td><td class="num soft">35.0%</td></tr><tr><td class="num"><span class="badge r0">9</span></td><th scope="row">Thomara Briscoe</th><td class="num pts">12</td><td class="num soft">3</td><td class="num soft">4.00</td><td class="num ">3</td><td class="num ">6</td><td class="num ">3</td><td class="num off">·</td><td class="num off">·</td><td class="num soft">65.8%</td></tr><tr><td class="num"><span class="badge r0">10</span></td><th scope="row">Jonathan Eigsti</th><td class="num pts">12</td><td class="num soft">4</td><td class="num soft">3.00</td><td class="num ">0</td><td class="num ">3</td><td class="num ">3</td><td class="num ">6</td><td class="num off">·</td><td class="num soft">56.1%</td></tr><tr><td class="num"><span class="badge r0">11</span></td><th scope="row">Michael Jackman</th><td class="num pts">10</td><td class="num soft">2</td><td class="num soft">5.00</td><td class="num off">·</td><td class="num ">6</td><td class="num ">4</td><td class="num off">·</td><td class="num off">·</td><td class="num soft">63.0%</td></tr><tr><td class="num"><span class="badge r0">12</span></td><th scope="row">Kyle DeMint</th><td class="num pts">10</td><td class="num soft">3</td><td class="num soft">3.33</td><td class="num ">1</td><td class="num ">6</td><td class="num off">·</td><td class="num ">3</td><td class="num off">·</td><td class="num soft">55.6%</td></tr><tr><td class="num"><span class="badge r0">13</span></td><th scope="row">Aldrick Lee</th><td class="num pts">10</td><td class="num soft">2</td><td class="num soft">5.00</td><td class="num off">·</td><td class="num ">6</td><td class="num ">4</td><td class="num off">·</td><td class="num off">·</td><td class="num soft">49.0%</td></tr><tr><td class="num"><span class="badge r0">14</span></td><th scope="row">Eric Denmead</th><td class="num pts">9</td><td class="num soft">3</td><td class="num soft">3.00</td><td class="num off">·</td><td class="num ">0</td><td class="num ">3</td><td class="num ">6</td><td class="num off">·</td><td class="num soft">66.6%</td></tr><tr><td class="num"><span class="badge r0">15</span></td><th scope="row">Therese McCabe</th><td class="num pts">9</td><td class="num soft">3</td><td class="num soft">3.00</td><td class="num ">3</td><td class="num ">3</td><td class="num off">·</td><td class="num off">·</td><td class="num ">3</td><td class="num soft">48.2%</td></tr><tr><td class="num"><span class="badge r0">16</span></td><th scope="row">Sharon Griffith</th><td class="num pts">7</td><td class="num soft">4</td><td class="num soft">1.75</td><td class="num ">3</td><td class="num ">1</td><td class="num ">0</td><td class="num ">3</td><td class="num off">·</td><td class="num soft">68.7%</td></tr><tr><td class="num"><span class="badge r0">17</span></td><th scope="row">Daniel Williams</th><td class="num pts">6</td><td class="num soft">3</td><td class="num soft">2.00</td><td class="num ">0</td><td class="num ">3</td><td class="num ">3</td><td class="num off">·</td><td class="num off">·</td><td class="num soft">65.8%</td></tr><tr><td class="num"><span class="badge r0">18</span></td><th scope="row">Cal Hoffman</th><td class="num pts">5</td><td class="num soft">3</td><td class="num soft">1.67</td><td class="num ">1</td><td class="num ">1</td><td class="num off">·</td><td class="num off">·</td><td class="num ">3</td><td class="num soft">43.2%</td></tr><tr><td class="num"><span class="badge r0">19</span></td><th scope="row">Allen Jones</th><td class="num pts">3</td><td class="num soft">1</td><td class="num soft">3.00</td><td class="num ">3</td><td class="num off">·</td><td class="num off">·</td><td class="num off">·</td><td class="num off">·</td><td class="num soft">66.0%</td></tr><tr><td class="num"><span class="badge r0">20</span></td><th scope="row">Flint Warren</th><td class="num pts">3</td><td class="num soft">2</td><td class="num soft">1.50</td><td class="num off">·</td><td class="num ">3</td><td class="num off">·</td><td class="num ">0</td><td class="num off">·</td><td class="num soft">50.0%</td></tr></tbody>
+</table></div>
+<p class="muted">A gold 9 is a perfect 3 and 0 night. A dot means that player sat the week out.</p>
+</section>
+<section class="rules" aria-labelledby="rules-h">
+<h2 id="rules-h" class="disp">How scoring works</h2>
+<ul>
+<li>Win 3 points, draw 1, loss 0. Three rounds each Thursday.</li>
+<li>Every night you play adds to your total. Miss a night and you keep what you have.</li>
+<li>Ties are broken by average opponent match win % (OMW) across the nights played.</li>
+<li>The league winner takes home the championship belt and a trophy to keep.</li>
+</ul>
+</section>
+<footer>Questions about your score? Find Eric at the shop on Thursday night.</footer>
+</main>
+</body>
+</html>
